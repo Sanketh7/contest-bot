@@ -160,7 +160,7 @@ Etherite Dagger,Etherite,15,15,15,20,25,20,15,15,15,15,15,15,15,15,15,15,15,15,1
 Carved Golem Remains,Golem Dagger,15,15,15,20,20,25,15,15,15,15,15,15,15,15,15,15,15,15,15,Dagger
 Symbiotic Ripper,Ripper,15,15,15,30,25,25,15,15,15,15,15,15,15,15,15,15,15,15,15,Dagger
 Corruption Cutter,,15,15,15,20,20,20,15,15,15,15,15,15,15,15,15,15,15,15,15,Dagger
-Dagger of Foul Malevolence,Foul,0,0,0,5,5,5,0,0,0,0,0,0,0,0,0,0,0,0,0,Dagger
+Dagger of Foul Malevolence,t12 dagger,0,0,0,5,5,5,0,0,0,0,0,0,0,0,0,0,0,0,0,Dagger
 Bone Dagger,,1,1,1,2,2,2,1,1,1,1,1,1,1,1,1,1,1,1,1,Dagger
 Sunshine Shiv,,10,10,10,15,15,15,10,10,10,10,10,10,10,10,10,10,10,10,10,Dagger
 Mister Mango,,10,10,10,15,15,15,10,10,10,10,10,10,10,10,10,10,10,10,10,Dagger
@@ -1626,7 +1626,7 @@ Staff of Unholy Sacrifice,Cult Staff,25,25,25,25,25,25,25,25,30,30,30,25,25,25,2
 Corruption Tether,,10,10,10,10,10,10,10,10,15,15,15,10,10,10,10,10,10,10,10,Staff
 The Phylactery,,10,10,10,10,10,10,10,10,20,15,15,10,10,10,10,10,10,10,10,Staff
 Edictum Praetoris,,15,15,15,15,15,15,15,15,20,20,25,15,15,15,15,15,15,15,15,Staff
-Staff of the Cosmic Whole,Cosmic,0,0,0,0,0,0,0,0,5,5,5,0,0,0,0,0,0,0,0,Staff
+Staff of the Cosmic Whole,t12 staff,0,0,0,0,0,0,0,0,5,5,5,0,0,0,0,0,0,0,0,Staff
 Staff of the Vital Unity,T13 Staff,10,10,10,10,10,10,10,10,20,20,20,10,10,10,10,10,10,10,10,Staff
 KoalaPOW,,10,10,10,10,10,10,10,10,15,15,15,10,10,10,10,10,10,10,10,Staff
 K.I.D.D. Force,KIDD Force,10,10,10,10,10,10,10,10,15,15,15,10,10,10,10,10,10,10,10,Staff
@@ -1931,3 +1931,44 @@ Ravenous Wand,,25,25,25,25,25,25,25,25,25,25,25,25,25,35,35,25,35,25,35,Wand
 Venerable Crystal Wand,,15,15,15,15,15,15,15,15,15,15,15,15,15,20,20,15,20,15,20,Wand
 Retrowinds Wand,,10,10,10,10,10,10,10,10,10,10,10,10,10,20,20,10,20,10,20,Wand
 Miniature Alien Generator,,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,
+Thousand Suns Spell,,0,0,0,0,0,0,0,0,0,10,0,0,0,0,0,0,0,0,0,Spell
+Dagger of Amethyst Prism,,0,0,0,5,5,5,0,0,0,0,0,0,0,0,0,0,0,0,0,Dagger
+Ring of the Burning Sun,,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,Ring
+Robe of the Summer Solstice,,0,0,0,0,0,0,0,0,5,5,5,0,0,5,5,5,5,0,0,Robe
+Honourable Shiba Kensei Skin,,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,Skin
+Shiny Esben's Vows,,15,15,15,15,15,15,15,15,15,20,15,15,15,15,15,15,15,15,15,Spell
+Playful Demon Trickster Skin,,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,Skin
+Urglemancer Mystic Skin,,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,Skin
+Big Pingus Pet Skin,,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,Skin
+Legacy Cloak of the Planewalker,,10,10,10,10,15,10,10,10,10,10,10,10,10,10,10,10,10,10,10,Cloak
+Staff of the Rising Sun,,0,0,0,0,0,0,0,0,5,5,5,0,0,0,0,0,0,0,0,Staff
+Death Skin,,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,Skin
+Void Spider Pet Skin,,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,Skin
+Legacy Doku No Ken,,15,15,15,15,15,15,15,15,15,15,15,20,20,15,15,15,15,20,15,Katana
+Shiny Crystalline Sigil,,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,33,Sigil
+Solo hm shatters,,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,Solo Dungeon Completes
+Snail of the Juggernaut Pet Skin,,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,Skin
+Shiny the Forgotten Ring,,37,37,37,37,37,37,37,37,37,37,37,37,37,37,37,37,37,37,37,Ring
+Lil Beach Rogue Skin,,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,Skin
+Parasol Maiden Ninja Skin,,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,Skin
+Grand Shaman Slurp Pet Skin,,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,Skin
+Shiny Elder Heartwood Staff,,15,15,15,15,15,15,15,15,23,23,23,15,15,15,15,15,15,15,15,Staff
+Traditional Blouse,,10,10,10,10,10,10,10,10,15,15,15,10,10,15,15,15,15,10,10,Robe
+Baby Bard Skin,,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,Skin
+Mini Timekeeper Mystic Skin,,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,Skin
+Legacy Demon Blade,,15,15,15,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,Sword
+Mini Royal Gladiator Paladin Skin,,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,Skin
+Traffic Cone Trickster Skin,,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,Skin
+Bedsheet Ghost Assassin Skin,,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,Skin
+Spooky boi Pet Skin,,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,Skin
+Legacy Spider's Eye Ring,,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,Ring
+Legacy Forgotten Ring,,32,32,32,32,32,32,32,32,32,32,32,32,32,32,32,32,32,32,32,Ring
+Legacy Ancient Spell: Pierce,,10,10,10,10,10,10,10,10,10,20,10,10,10,10,10,10,10,10,10,Spell
+Apprentice Wizard Skin,,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,Skin
+Shiny Crystallized Worm Spellblade,,25,25,25,25,25,25,25,25,35,35,35,25,25,25,25,25,25,25,25,Spellblade
+Frost Ronin Samurai Skin,,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,Skin
+Mini Royal Crossbowman Archer Skin,,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,Skin
+Firestarter,,10,10,10,10,10,10,15,15,10,10,10,10,10,10,10,15,10,10,10,Bow
+Frost Harbinger Set Token,,1,1,1,1,1,1,1,1,1,1,1,1,1,5,1,1,1,1,1,Set Token
+Scuba Diver Huntress Skin,,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,Skin
+Legacy Sentient Staff,,5,5,5,5,5,5,5,5,10,10,10,5,5,5,5,5,5,5,5,Staff
