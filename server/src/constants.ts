@@ -31,8 +31,14 @@ export const CHARACTER_MODIFIERS = [
   "No_Loot_Boosts",
   "Quest_Chests_Allowed",
 ] as const;
+export const SELECTABLE_CHARACTER_MODIFIERS = [
+  "No_Pet",
+  "UT_ST_Only",
+  "No_Loot_Boosts",
+  "Quest_Chests_Allowed",
+] as const;
 export const CHARACTER_MODIFER_PERCENTS: Record<CharacterModifier, number> = {
-  No_Pet: 15,
+  No_Pet: 10,
   Crucible: 7,
   UT_ST_Only: 3,
   Duo: -5,

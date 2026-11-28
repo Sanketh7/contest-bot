@@ -10,7 +10,7 @@ import {
   StringSelectMenuOptionBuilder,
   User,
 } from "discord.js";
-import { CHARACTER_MODIFIERS, DEFAULT_TIMEOUT_MS, ROTMG_CLASSES } from "../constants";
+import { SELECTABLE_CHARACTER_MODIFIERS, DEFAULT_TIMEOUT_MS, ROTMG_CLASSES } from "../constants";
 import {
   createCharacter,
   getActiveCharacterByUserId,
@@ -134,9 +134,9 @@ export class NewCharacterProcess extends Process<Contest> {
       .setCustomId(menuCustomId)
       .setPlaceholder("Select modifiers (optional).")
       .setMinValues(0)
-      .setMaxValues(CHARACTER_MODIFIERS.length)
+      .setMaxValues(SELECTABLE_CHARACTER_MODIFIERS.length)
       .addOptions(
-        ...CHARACTER_MODIFIERS.map((m) =>
+        ...SELECTABLE_CHARACTER_MODIFIERS.map((m) =>
           new StringSelectMenuOptionBuilder()
             .setLabel(formatModifierChoiceForDisplay(m))
             .setValue(m)
