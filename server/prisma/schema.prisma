@@ -33,6 +33,7 @@ enum CharacterModifier {
   Duo
   No_Loot_Boosts
   Quest_Chests_Allowed
+  Shiny_Only
 }
 
 generator client {

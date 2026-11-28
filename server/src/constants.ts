@@ -30,12 +30,14 @@ export const CHARACTER_MODIFIERS = [
   "Duo",
   "No_Loot_Boosts",
   "Quest_Chests_Allowed",
+  "Shiny_Only",
 ] as const;
 export const SELECTABLE_CHARACTER_MODIFIERS = [
   "No_Pet",
   "UT_ST_Only",
   "No_Loot_Boosts",
   "Quest_Chests_Allowed",
+  "Shiny_Only",
 ] as const;
 export const CHARACTER_MODIFER_PERCENTS: Record<CharacterModifier, number> = {
   No_Pet: 10,
@@ -44,6 +46,7 @@ export const CHARACTER_MODIFER_PERCENTS: Record<CharacterModifier, number> = {
   Duo: -5,
   No_Loot_Boosts: 5,
   Quest_Chests_Allowed: -5,
+  Shiny_Only: 5,
 } as const;
 
 export const ACL_GROUPS = ["Admin", "Moderator", "Officer", "Contest Staff", "Contestant"] as const;
